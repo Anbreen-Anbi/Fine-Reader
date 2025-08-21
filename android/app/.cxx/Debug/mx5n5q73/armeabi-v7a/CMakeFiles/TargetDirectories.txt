@@ -1,0 +1,2 @@
+/Users/anbreenanbi/Documents/Work/Compressed Files/Projects/fine_reader/android/app/.cxx/Debug/mx5n5q73/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/anbreenanbi/Documents/Work/Compressed Files/Projects/fine_reader/android/app/.cxx/Debug/mx5n5q73/armeabi-v7a/CMakeFiles/rebuild_cache.dir
